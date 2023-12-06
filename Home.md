@@ -5,5 +5,6 @@
 2. Code Style/Smell
   * Please use Black to format your code: https://black.readthedocs.io/en/stable/getting_started.html, one can use the following command to format the code: `black <filename>`.
   * Please use flake8 to check your code: https://flake8.pycqa.org/en/latest/index.html, one can use the following command to check the code: `flake8 <filename>`.
-3. If you want to work on multiple branches at the same time, please use `git worktree` to create multiple working trees: https://git-scm.com/docs/git-worktree
+3. If you want to work on multiple branches at the same time, please use `git worktree` to create multiple working trees: https://git-scm.com/docs/git-worktree.
+  * [How to use Git worktree](Git_worktree.md): 
 4. Regarding the documentation, please use the following format: https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
