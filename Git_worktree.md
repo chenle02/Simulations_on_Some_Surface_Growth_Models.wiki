@@ -1,11 +1,11 @@
 # Work flow using git worktree:
 
 1. Create a bare branch:
-    ```
+    ``` shell
     git clone --bare git@github.com:chenle02/Simulations_on_Some_Surface_Growth_Models.git Simulation_Worktree
     ```
     The output and the folders look like this:
-    ```
+    ``` shell
     ❯ git clone --bare git@github.com:chenle02/Simulations_on_Some_Surface_Growth_Models.git Simulation_Worktree
     Cloning into bare repository 'Simulation_Worktree'...
     remote: Enumerating objects: 867, done.
@@ -53,7 +53,7 @@
     ```
 
  2. Add the main branch to the bare branch in the folder branches:
-    ```
+    ``` shell
     ~/Simulation_Worktree main
     ❯ git worktree add branches/main main
     Preparing worktree (checking out 'main')
@@ -96,7 +96,7 @@
     12 directories, 18 files
    ```
 2. Add the Tetris_Domino branch in the folder branches:
-    ```
+   ``` shell
     ~/Simulation_Worktree main
     ❯ git worktree add branches/Tetris_Domino Tetris_Domino
     Preparing worktree (checking out 'Tetris_Domino')
@@ -142,7 +142,7 @@
     ```
 
 3. Add the SOS_Working branch to the folder branches:
-    ```
+   ``` shell
     ~/Simulation_Worktree main
     ❯ git worktree add branches/SOS_Working SOS_Working
     Preparing worktree (checking out 'SOS_Working')
@@ -187,4 +187,34 @@
         └── Tetris_Domino
 
     16 directories, 18 files
+    ```
+
+4. Now you can work on multiple branches at the same time:
+    ```shell
+    ~/Simulation_Worktree main
+    ❯ cd branches/main
+
+    ~/Simulation_Worktree/branches/main main
+    ❯ git branch
+    + SOS_Working
+    + Tetris_Domino
+    * main
+
+    ~/Simulation_Worktree/branches/main main
+    ❯ cd ../Tetris_Domino
+
+    ~/Simulation_Worktree/branches/Tetris_Domino Tetris_Domino
+    ❯ git branch
+    + SOS_Working
+    * Tetris_Domino
+    + main
+
+    ~/Simulation_Worktree/branches/Tetris_Domino Tetris_Domino
+    ❯ cd ../SOS_Working
+
+    ~/Simulation_Worktree/branches/SOS_Working SOS_Working
+    ❯ git branch
+    * SOS_Working
+    + Tetris_Domino
+    + main
     ```
