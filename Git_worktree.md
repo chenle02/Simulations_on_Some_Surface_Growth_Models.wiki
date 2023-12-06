@@ -94,7 +94,7 @@
         └── main
 
     12 directories, 18 files
-   ```
+    ```
 2. Add the Tetris_Domino branch in the folder branches:
    ``` shell
     ~/Simulation_Worktree main
@@ -139,7 +139,7 @@
         └── Tetris_Domino
 
     14 directories, 18 files
-    ```
+   ```
 
 3. Add the SOS_Working branch to the folder branches:
    ``` shell
@@ -187,10 +187,10 @@
         └── Tetris_Domino
 
     16 directories, 18 files
-    ```
+   ```
 
 4. Now you can work on multiple branches at the same time:
-    ```shell
+   ```shell
     ~/Simulation_Worktree main
     ❯ cd branches/main
 
@@ -217,4 +217,4 @@
     * SOS_Working
     + Tetris_Domino
     + main
-    ```
+   ```
