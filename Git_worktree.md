@@ -1,4 +1,5 @@
 # Work flow using git worktree:
+
 1. Create a bare branch:
     ```
     git clone --bare git@github.com:chenle02/Simulations_on_Some_Surface_Growth_Models.git Simulation_Worktree
@@ -50,6 +51,7 @@
 
     9 directories, 18 files
     ```
+
  2. Add the main branch to the bare branch in the folder branches:
     ```
     ~/Simulation_Worktree main
@@ -138,6 +140,7 @@
 
     14 directories, 18 files
     ```
+
 3. Add the SOS_Working branch to the folder branches:
     ```
     ~/Simulation_Worktree main
