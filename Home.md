@@ -8,3 +8,19 @@
 3. If you want to work on multiple branches at the same time, please use `git worktree` to create multiple working trees: https://git-scm.com/docs/git-worktree.
   * [How to use Git worktree](Git_worktree.md): 
 4. Regarding the documentation, please use the following format: https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
+5. Source command.vim in each folder: Put the following code in your `init.vim`
+```
+" Function to source only if the file command.vim exists
+" https://devel.tech/snippets/n/vIIMz8vZ/load-vim-source-files-only-if-they-exist
+function! SourceIfExists(file)
+  if filereadable(expand(a:file))
+    " if input("Coffee or beer? ") == "beer"
+    "   echo "Cheers!"
+    " endif
+    echom a:file . " is about to be sourced."
+    exe 'source' a:file
+  endif
+endfunction
+autocmd BufEnter * call SourceIfExists("command.vim")
+
+```
