@@ -24,3 +24,4 @@ endfunction
 autocmd BufEnter * call SourceIfExists("command.vim")
 
 ```
+6. [Lsp Config for nvim](Lsp-Config-for-nvim.md)
